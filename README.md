@@ -155,6 +155,28 @@ My work spans full-stack web development, machine learning, and open source. Whe
 
 **💫 Open source · [Fedify](https://github.com/fedify-dev/fedify)**
 
+Fedify is a TypeScript framework for building federated services with ActivityPub.
+
+**Latest pull request · Awaiting review**
+
+Added Ed25519 request signing for RFC 9421, including retries for `Accept-Signature` challenges. A round-trip test signs a request and checks that Fedify can verify it. [#1438](https://github.com/fedify-dev/fedify/pull/1438)
+
+**Merged contributions**
+
+| Area | Contribution | Pull requests |
+|---|---|---|
+| WebFinger diagnostics | Exposed opt-in lookup diagnostics through `withDiagnostics` and added distinct CLI messages for missing resources, invalid responses, and network or server errors. | [#1296](https://github.com/fedify-dev/fedify/pull/1296) |
+| Debugger dashboard | Added trace and log filters to the dashboard and its JSON APIs, and reworked polling to detect changes in the filtered trace list. | [#1204](https://github.com/fedify-dev/fedify/pull/1204) |
+| Static analysis | Rewrote the outbox delivery rule using path-aware AST analysis and added a separate rule for unawaited delivery promises. | [#1050](https://github.com/fedify-dev/fedify/pull/1050), [#1067](https://github.com/fedify-dev/fedify/pull/1067) |
+| Actor validation | Added a `preferredUsername` lint rule and corrected shared handling of `Tombstone` returns and `preferredUsernames` initializers. | [#1022](https://github.com/fedify-dev/fedify/pull/1022) |
+| Regression tests | Added tests for the Express and h3 integrations and tested KV expiry with Miniflare bindings. | [#985](https://github.com/fedify-dev/fedify/pull/985), [#1007](https://github.com/fedify-dev/fedify/pull/1007), [#1021](https://github.com/fedify-dev/fedify/pull/1021) |
+
+For actor validation, invalid WebFinger responses, and Ed25519 signing, I confirmed that targeted regression tests failed on the original code and passed with the fixes applied.
+
+<!-- ---
+
+**💫 Open source · [Fedify](https://github.com/fedify-dev/fedify)**
+
 An ActivityPub server framework in TypeScript. I contributed lint rules and regression tests, focusing on code-path analysis and behavior that mocks alone do not verify.
 
 Selected merged contributions:
@@ -166,7 +188,7 @@ Selected merged contributions:
 | Regression tests | Added test suites for Express/h3 integrations and KV-expiry tests using Miniflare bindings. | [#985](https://github.com/fedify-dev/fedify/pull/985), [#1007](https://github.com/fedify-dev/fedify/pull/1007), [#1021](https://github.com/fedify-dev/fedify/pull/1021) |
 
 For actor validation, I checked that regression tests failed when the fix was reverted and removed tests that passed either way.
-
+-->
 ---
 
 **🚀 Machine learning projects**
