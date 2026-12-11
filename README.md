@@ -157,11 +157,14 @@ My work spans full-stack web development, machine learning, and open source. Whe
 
 Fedify is a TypeScript framework for building federated services with ActivityPub.
 
+<!--
 **Latest pull request · Awaiting review**
 
 Added Ed25519 request signing for RFC 9421, including retries for `Accept-Signature` challenges. A round-trip test signs a request and checks that Fedify can verify it. [#1438](https://github.com/fedify-dev/fedify/pull/1438)
+-->
 
-**Merged contributions**
+<!--**Merged contributions**-->
+**Contributions**
 
 | Area | Contribution | Pull requests |
 |---|---|---|
@@ -170,6 +173,7 @@ Added Ed25519 request signing for RFC 9421, including retries for `Accept-Signat
 | Static analysis | Rewrote the outbox delivery rule using path-aware AST analysis and added a separate rule for unawaited delivery promises. | [#1050](https://github.com/fedify-dev/fedify/pull/1050), [#1067](https://github.com/fedify-dev/fedify/pull/1067) |
 | Actor validation | Added a `preferredUsername` lint rule and corrected shared handling of `Tombstone` returns and `preferredUsernames` initializers. | [#1022](https://github.com/fedify-dev/fedify/pull/1022) |
 | Regression tests | Added tests for the Express and h3 integrations and tested KV expiry with Miniflare bindings. | [#985](https://github.com/fedify-dev/fedify/pull/985), [#1007](https://github.com/fedify-dev/fedify/pull/1007), [#1021](https://github.com/fedify-dev/fedify/pull/1021) |
+| HTTP Message Signatures | Added Ed25519 signing for RFC 9421, including retries for `Accept-Signature` challenges, while keeping RSA for ordinary outbound delivery. | [#1438](https://github.com/fedify-dev/fedify/pull/1438) |
 
 For actor validation, invalid WebFinger responses, and Ed25519 signing, I confirmed that targeted regression tests failed on the original code and passed with the fixes applied.
 
