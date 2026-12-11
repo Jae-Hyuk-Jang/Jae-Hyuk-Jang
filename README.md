@@ -175,6 +175,7 @@ Added Ed25519 request signing for RFC 9421, including retries for `Accept-Signat
 | Regression tests | Added tests for the Express and h3 integrations and tested KV expiry with Miniflare bindings. | [#985](https://github.com/fedify-dev/fedify/pull/985), [#1007](https://github.com/fedify-dev/fedify/pull/1007), [#1021](https://github.com/fedify-dev/fedify/pull/1021) |
 | HTTP Message Signatures | Added Ed25519 signing for RFC 9421, including retries for `Accept-Signature` challenges, while keeping RSA for ordinary outbound delivery. | [#1438](https://github.com/fedify-dev/fedify/pull/1438) |
 
+
 For actor validation, invalid WebFinger responses, and Ed25519 signing, I confirmed that targeted regression tests failed on the original code and passed with the fixes applied.
 
 <!-- ---
